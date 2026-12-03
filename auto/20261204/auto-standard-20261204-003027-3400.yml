@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 00:30:27
+environment: development
+
+service:
+  name: sjnmgfva
+  port: 3793
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 16
+  quality: standard
