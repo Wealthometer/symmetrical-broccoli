@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-03T21:23:51",
+                     "branch":  "bugfix/update-config-6675",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  1476,
+                 "type":  "metric",
+                 "payload":  "yhBRMltWzvTdnQIOaEcLVKbNmjFpGPZq",
+                 "priority":  4,
+                 "status":  "inactive"
+             }
+}
