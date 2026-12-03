@@ -1,0 +1,13 @@
+# Generated: 2026-12-03 20:55:00
+environment: staging
+
+service:
+  name: lrwohike
+  port: 3267
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 16
+  quality: buggy
