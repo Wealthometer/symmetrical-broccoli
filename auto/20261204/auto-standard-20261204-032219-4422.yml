@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:22:20
+environment: development
+
+service:
+  name: tpwzmuio
+  port: 3730
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 55
+  quality: standard
