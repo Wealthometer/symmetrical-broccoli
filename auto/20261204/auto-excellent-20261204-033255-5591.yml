@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 03:32:55
+environment: development
+
+service:
+  name: ijzqksup
+  port: 3480
+  replicas: 1
+
+settings:
+  debug: false
+  timeout: 10
+  quality: excellent
