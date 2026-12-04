@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:29:56
+environment: development
+
+service:
+  name: wczdeayo
+  port: 3585
+  replicas: 3
+
+settings:
+  debug: false
+  timeout: 55
+  quality: standard
