@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 04:24:22
+environment: development
+
+service:
+  name: hqnfkljx
+  port: 3158
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: true
+  timeout: 29
+  quality: buggy
