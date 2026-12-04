@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 03:47:45
+environment: production
+
+service:
+  name: tmnelais
+  port: 3379
+  replicas: 3
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 55
+  quality: buggy
