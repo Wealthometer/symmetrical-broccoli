@@ -1,0 +1,12 @@
+# Generated: 2026-12-04 04:38:11
+environment: development
+
+service:
+  name: dmqgnouk
+  port: 3566
+  replicas: 1
+
+settings:
+  debug: true
+  timeout: 47
+  quality: standard
