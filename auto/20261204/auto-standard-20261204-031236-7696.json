@@ -1,0 +1,14 @@
+{
+    "metadata":  {
+                     "generated":  "2026-12-04T03:12:37",
+                     "branch":  "bugfix/fix-config-7465",
+                     "quality":  "standard"
+                 },
+    "data":  {
+                 "id":  6499,
+                 "type":  "user",
+                 "payload":  "OSpmUeCbRLzXrhNfBxctToZWsylkHGua",
+                 "priority":  5,
+                 "status":  "active"
+             }
+}
