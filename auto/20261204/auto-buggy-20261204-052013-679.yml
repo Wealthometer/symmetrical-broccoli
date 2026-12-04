@@ -1,0 +1,13 @@
+# Generated: 2026-12-04 05:20:13
+environment: production
+
+service:
+  name: tlkcemrf
+  port: 3890
+  replicas: 4
+  port: 'INVALID'
+
+settings:
+  debug: false
+  timeout: 29
+  quality: buggy
